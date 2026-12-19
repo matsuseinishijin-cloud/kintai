@@ -572,14 +572,14 @@ export default function ShiftCalendar({ emps, shifts: shiftsFromProps, shiftDefs
                             isExcluded ? (
                               <>
                                 <div style={{ fontSize: 11, fontWeight: 700, color: textColor }}>除外中</div>
-                                <div style={{ fontSize: 9, color: "#9ca3af" }}>{(rawShiftMin / 60).toFixed(1)}/{weekLimit}h</div>
+                                <div style={{ fontSize: 9, color: "#9ca3af" }}>{(total / 60).toFixed(1)}/{weekLimit}h</div>
                               </>
                             ) : (
                               <>
                                 <div style={{ fontSize: 11, fontWeight: 700, color: textColor }}>
                                   {isExact ? "完了✓" : isOver ? `+${(diff).toFixed(1)}超過` : `残${(-diff).toFixed(1)}h`}
                                 </div>
-                                <div style={{ fontSize: 9, color: "#9ca3af" }}>{(rawShiftMin / 60).toFixed(1)}/{weekLimit}h</div>
+                                <div style={{ fontSize: 9, color: "#9ca3af" }}>{(total / 60).toFixed(1)}/{weekLimit}h</div>
                               </>
                             )
                           ) : (
